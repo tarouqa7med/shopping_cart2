@@ -1,0 +1,8 @@
+git init
+git add *
+git commit -m "myCommit"
+git branch -M main
+git remote add origin https://github.com/tarouqa7med/shopping_cart2.git
+git push -u origin main
+ng add angular-cli-ghpages
+ng deploy --base-href=/shopping_cart2/
