@@ -1,5 +1,6 @@
-import { Component, input } from '@angular/core';
+import { Component, inject, input } from '@angular/core';
 import { CartModel } from '../../Models/product.model';
+import { CartService } from '../../Services/cart/cart.service';
 
 @Component({
   imports: [],
@@ -9,4 +10,7 @@ import { CartModel } from '../../Models/product.model';
 })
 export class CartItems {
         cartItem = input.required<CartModel>();
+        cartService = inject(CartService);
+
+        isActive: boolean = true;
 }

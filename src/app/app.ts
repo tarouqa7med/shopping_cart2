@@ -2,11 +2,10 @@ import { Component, signal } from '@angular/core';
 import { ProductModel } from './Models/product.model';
 import { HeaderDirective } from './Directives/header';
 import { ProductsList } from './Components/products-list/products-list';
-import { CartItems } from './Components/cart-items/cart-items';
 import { Cart } from './Components/cart/cart';
 
 @Component({
-  imports: [HeaderDirective, ProductsList, CartItems, Cart],
+  imports: [HeaderDirective, ProductsList, Cart],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',

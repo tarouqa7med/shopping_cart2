@@ -7,14 +7,14 @@
                         <h6>{{cartItem().name}}</h6>
                         <p class="fw-semibold">{{cartItem().price}}<sup>$</sup></p>
                         <div class="d-flex justify-content-start align-items-center">
-                                <button class="btn btn-primary"><i class="fa-solid fa-plus"></i></button>
-                                <span class="mx-2">Q</span>
-                                <button class="btn btn-danger"><i class="fa-solid fa-minus"></i></button>
+                                <button class="btn btn-primary" [disabled]="(cartItem().quantity>=50?isActive:!isActive)" (click)="cartService.addProduct(cartItem())"><i class="fa-solid fa-plus"></i></button>
+                                <span class="mx-2">{{cartItem().quantity}}</span>
+                                <button class="btn btn-danger" [disabled]="(cartItem().quantity<=0?isActive:!isActive)" (click)="cartService.removeProduct(cartItem())"><i class="fa-solid fa-minus"></i></button>
                         </div>
                 </div>
                 <div class="d-flex flex-column">
-                        <p>{{cartItem().price.toFixed(2)}}</p>
-                        <button class="btn">Remove</button>
+                        <p>{{(cartItem().price * cartItem().quantity).toFixed(2)}}</p>
+                        <button class="btn btn-secondary" (click)="cartService.removeProductBtn(cartItem().id)">Remove</button>
                 </div>
         </div>
 </div>
