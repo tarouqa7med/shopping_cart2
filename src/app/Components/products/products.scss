@@ -1,0 +1,35 @@
+
+.product {
+        .card {
+                background: linear-gradient(to right, #e6e6f9, #ffffff);
+                box-shadow: 0 0 50px #e6e6ff inset;
+                border: 1px solid #a2a2c5;
+                transition-duration: 200ms;
+
+                &:hover {
+                        box-shadow: 0 0 50px #e6e6ff inset,
+                                3px 3px 5px #a7a7b5;
+                }
+                .image {
+                        background-color: rgb(255, 216, 216);
+                }
+                .card-body {
+                        h5 {
+                                font-weight: bold;
+                        }
+                        p {
+                                font-weight: light;
+                        }
+                        button {
+                                background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+                                
+                                &:hover {
+                                        background: linear-gradient(to right, #34345a, #3e3782, #191446);
+                                }
+                                &:active {
+                                        background: linear-gradient(to right, #404070, #494098, #211a5c);
+                                }
+                        }
+                }
+        }
+}

@@ -1,0 +1,16 @@
+
+<div class="col product">
+        <div class="card h-100">
+                <div class="image overflow-hidden rounded-top-2">
+                        <img src="images/{{product().image}}" class="card-img-top w-75 m-auto d-block" alt="...">
+                </div>
+                <div class="card-body">
+                        <div style="height: 200px;">
+                                <h5 class="card-title mb-3 text-center fw-bold">{{product().name}}</h5>
+                                <p class="description card-text">{{product().description}}</p>
+                        </div>
+                        <p class="card-text text-primary fs-3 fw-semibold">{{product().price.toFixed(2)}}<sup>$</sup></p>
+                        <button class="btn text-white fw-semibold border border-1 border-black" (click)="addProduct(product())">Add to Cart</button>
+                </div>
+        </div>
+</div>
